@@ -15,9 +15,9 @@ Part of the DevOps Micro Internship (DMI) with Agentic AI
 | Field | Your response |
 | --- | --- |
 | Full name | Christian Aryee |
-| Cohort 3 group | Group 2 ✍️ |
+| Cohort 3 group | Group 2 |
 | GitHub username | chrispok18 |
-| LinkedIn profile URL | https://www.linkedin.com/in/caryee/ ✍️ |
+| LinkedIn profile URL | https://www.linkedin.com/in/caryee/ |
 | Individual platform repository URL | https://github.com/chrispok18/petclinic-platform |
 
 ## Purpose
@@ -615,7 +615,7 @@ I ran the add-on teardown **before** `terraform destroy` because the ALB is crea
 **Did any project resources remain?**
 
 - **Found and resolved:** right after the destroy, my CLI sweep found an automated RDS snapshot (`rds:petclinic-dev-mysql-2026-11-21-19-42`) from the 7-day backup retention. When I re-checked the next day, both the snapshot list and the automated-backups list were empty: AWS removed it after the database was deleted.
-- **Remaining on purpose:** the S3 Terraform state bucket and the DynamoDB lock table created by `bootstrap-state.sh`. They cost less than $0.01 per month. I am keeping them until my submission is reviewed and will delete them by ✍️ 5 December 2026.
+- **Remaining on purpose:** the S3 Terraform state bucket and the DynamoDB lock table created by `bootstrap-state.sh`. They cost less than $0.01 per month. I am keeping them until my submission is reviewed and will delete them by 5 December 2026.
 - **Not a project resource:** the unnamed AWS default VPC in eu-central-1, which existed before the project.
 - EKS clusters, EC2 instances, load balancers, EBS volumes, Elastic IPs, NAT gateways (none were created), RDS instances, ECR repositories and Secrets Manager secrets: **none remain**.
 
@@ -631,7 +631,7 @@ Reflect on your individual project, technical decisions, and experience using Cl
 
 #### 1. What was the most challenging part of deploying your platform to your selected cloud platform, and how did you handle it?
 
-My internet connection. I'm in Ghana and the cluster was in Frankfurt, and on build day Helm kept timing out on large downloads: the Kubernetes OpenAPI schema, the Prometheus CRDs and even the chart index files. Instead of re-running blindly, I read the errors, saw that only the large downloads were failing, and had Claude Code make the install script robust with longer timeouts, retries, CRDs applied one by one and the chart pulled via OCI. The second run deployed everything. I also learned to run a pre-flight check: my vCPU quota was only 5, so I switched to 2 larger nodes before applying anything. ✍️
+My internet connection. I'm in Ghana and the cluster was in Frankfurt, and on build day Helm kept timing out on large downloads: the Kubernetes OpenAPI schema, the Prometheus CRDs and even the chart index files. Instead of re-running blindly, I read the errors, saw that only the large downloads were failing, and had Claude Code make the install script robust with longer timeouts, retries, CRDs applied one by one and the chart pulled via OCI. The second run deployed everything. I also learned to run a pre-flight check: my vCPU quota was only 5, so I switched to 2 larger nodes before applying anything.
 
 #### 2. What belongs in your platform repository, and how is it different from the application repository?
 
@@ -660,7 +660,6 @@ I used the app through the ALB: I listed owners, opened pets and visit history, 
 - **Tracing and performance:** exclude `/actuator/**` from tracing, lower sampling, fix trace propagation on the gateway aggregation endpoint, and fix the N+1 query.
 - **Quota for rolling updates:** enough vCPU for a surge node during node-group upgrades.
 
-✍️
 
 ---
 
@@ -749,15 +748,15 @@ Add the following at the end of your blog. Replace `YOUR-GITHUB-USERNAME` with y
 
 ### Evidence
 
-**Blog platform:** Medium ✍️
+**Blog platform:** Medium
 
-**Blog title:** Building a Kubernetes Platform on AWS for Spring Petclinic ✍️
+**Blog title:** Building a Kubernetes Platform on AWS for Spring Petclinic
 
 #### Published Blog URL
 
 Paste your published blog URL here:
 
-`✍️ https://medium.com/@chrispok18/building-a-kubernetes-platform-on-aws-for-spring-petclinic-342f95dc4823`
+`https://medium.com/@chrispok18/building-a-kubernetes-platform-on-aws-for-spring-petclinic-342f95dc4823`
 
 Ensure that the published blog and its images can be viewed by the submission reviewer.
 
@@ -829,7 +828,7 @@ I confirm that this submission accurately represents my individual deployment. I
 
 **Full name:** Christian Aryee  
 
-**Date:** ✍️ 28 November 2026
+**Date:** 28 November 2026
 
 ---
 
